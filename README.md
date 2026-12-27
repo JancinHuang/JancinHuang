@@ -106,15 +106,6 @@ Building reliable backend systems and exploring practical AI applications.
 
 ---
 
-## GitHub | 开源活动
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=JancinHuang&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" height="165" alt="GitHub Statistics" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=JancinHuang&layout=compact&hide_border=true&theme=transparent" height="165" alt="Top Languages" />
-</p>
-
----
-
 <p align="center">
   <sub>Building step by step. Learning continuously. Creating meaningful things.</sub>
   <br/>
